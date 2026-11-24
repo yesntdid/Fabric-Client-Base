@@ -1,0 +1,28 @@
+{
+	"required": true,
+	"package": "yesnt.did.clientbase.core.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"HudMixin",
+		"InventoryScreenMixin",
+		"KeyboardMixin",
+		"TickMixin",
+		"ScreenMixin",
+		"FogRendererMixin",
+		"ParticleMixin",
+		"EndPortalBlockEntityMixin",
+		"EndPortalRendererMixin",
+		"ParticleEngineMixin",
+		"AbstractContainerScreenMixin",
+		"PacketMixin",
+		"WinScreenMixin",
+		"BossHealthOverlayMixin",
+		"BossEventMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
